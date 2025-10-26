@@ -1,0 +1,16 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<h1>CLO Coverage Frequency</h1>
+<table border="1">
+    <tr>
+        <th>CLO</th>
+        <th>Times Assessed</th>
+    </tr>
+    {% for row in results %}
+    <tr>
+        <td>{{ row.rubric__clo__description }}</td>
+        <td>{{ row.times_assessed }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

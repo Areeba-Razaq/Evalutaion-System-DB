@@ -1,0 +1,18 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<h1>Assessment-wise Performance Breakdown</h1>
+<table border="1">
+    <tr>
+        <th>Assessment</th>
+        <th>Average Score</th>
+        <th>Students Evaluated</th>
+    </tr>
+    {% for row in results %}
+    <tr>
+        <td>{{ row.assessment__title }}</td>
+        <td>{{ row.average_score }}</td>
+        <td>{{ row.students_evaluated }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<h1>Top-performing Students in CLO 1</h1>
+<table border="1">
+    <tr>
+        <th>Student</th>
+        <th>Score</th>
+    </tr>
+    {% for row in results %}
+    <tr>
+        <td>{{ row.student__name }}</td>
+        <td>{{ row.level__score }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<h1>Student Average Score Report</h1>
+<table border="1">
+    <tr>
+        <th>Student</th>
+        <th>Average Score</th>
+    </tr>
+    {% for row in results %}
+    <tr>
+        <td>{{ row.student__name }}</td>
+        <td>{{ row.average_score }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

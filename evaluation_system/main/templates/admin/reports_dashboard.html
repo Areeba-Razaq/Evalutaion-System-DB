@@ -1,0 +1,12 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+<h1>Reports Dashboard</h1>
+<ul>
+    <li><a href="{% url 'main:clo_report' %}">CLO-wise Report</a></li>
+    <li><a href="{% url 'main:student_avg_score_report' %}">Student Average Score Report</a></li>
+    <li><a href="{% url 'main:top_students_clo1_report' %}">Top-performing Students in CLO 1</a></li>
+    <li><a href="{% url 'main:assessment_performance_report' %}">Assessment-wise Performance</a></li>
+    <li><a href="{% url 'main:clo_coverage_report' %}">CLO Coverage Frequency</a></li>
+</ul>
+{% endblock %}
